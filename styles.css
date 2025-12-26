@@ -1,0 +1,140 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #FFFFFF;
+    color: #0E0F13;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2F3348;
+}
+
+h2 {
+    color: #8E94B5;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.inputs, .grafico-section {
+    flex: 1;
+    background: #3E526D;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(142, 148, 181, 0.1);
+    border: 1px solid #8E94B5;
+    color: #FFFFFF;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+label {
+    width: 260px;
+    font-weight: bold;
+    color: #0E0F13;
+}
+
+input,
+select {
+    padding: 8px;
+    border: 1px solid #8E94B5;
+    border-radius: 4px;
+    flex: 1;
+    background: #FFFFFF;
+    color: #0E0F13;
+}
+
+button {
+    margin-top: 10px;
+    padding: 20px 20px;
+    background-color: #5F769A !important;
+    color: #FFFFFF !important;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+    font-size: 2.5em;
+    height: 80px;
+}
+
+button:hover {
+    background-color: #3E526D !important;
+}
+
+footer {
+    border-top: 3px solid #8E94B5;
+    margin-top: 20px;
+    background-color: #3E526D;
+    color: #FFFFFF;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.alert-info {
+    background-color: #2F3348;
+    color: #FFFFFF;
+    border-color: #8E94B5;
+}
+
+.alert-danger {
+    background-color: #3E526D;
+    color: #FFFFFF;
+    border-color: #3E526D;
+}
+
+.text-success {
+    color: #5F769A !important;
+}
+
+.text-danger {
+    color: #3E526D !important;
+}
+
+.grafico-contenedor {
+    width: 100%;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 4px;
+
+}
+
+#grafico {
+    width: 100% !important;
+    height: 400px !important;
+}
+
+.footer-integrantes {
+    margin-top: 30px;
+    padding-top: 15px;
+    text-align: center;
+    border-top: 1px solid #d9d9d9;
+    color: #353535;
+    font-size: 0.9em;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .inputs, .grafico-section {
+        flex: none;
+    }
+
+    label {
+        width: 150px;
+    }
+}
